@@ -5,6 +5,8 @@ import { Routes, Route } from 'react-router-dom';
 import Login from './Login'
  import './index.css'
  import SignUp from './Signup';
+import Dashboard from './DashBoard';
+import News from './News';
 
 function App() {
 
@@ -14,6 +16,8 @@ function App() {
       <Route path="/" element={<Login />} />
        <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp/>}/>
+      <Route path="/Dashboard" element={<Dashboard/>}/>
+      <Route path="/News" element={<News/>}/>
     </Routes>
   
         </>

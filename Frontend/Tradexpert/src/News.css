@@ -1,0 +1,401 @@
+/* .newsPage{
+
+padding:40px;
+background:#f6f7fb;
+font-family:Arial;
+
+}
+
+.title{
+
+font-size:28px;
+margin-bottom:20px;
+
+}
+
+.stockButtons{
+
+display:flex;
+gap:10px;
+margin-bottom:20px;
+
+}
+
+.stockBtn{
+
+padding:8px 18px;
+border:none;
+background:white;
+border-radius:6px;
+cursor:pointer;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+
+}
+
+.stockBtn:hover{
+
+background:#3b82f6;
+color:white;
+
+}
+
+.stockCard{
+
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+
+}
+
+.stockHeader{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.priceValue{
+
+font-size:24px;
+font-weight:bold;
+margin-right:10px;
+
+}
+
+.green{
+
+color:#16a34a;
+
+}
+
+.red{
+
+color:#dc2626;
+
+}
+
+.chartBox{
+
+margin-top:20px;
+
+}
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-top:25px;
+
+}
+
+.companyDesc{
+
+margin-top:20px;
+color:#444;
+
+}
+
+.newsSection{
+
+margin-top:40px;
+
+}
+
+.newsItem{
+
+background:white;
+padding:20px;
+margin-top:15px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+}
+
+.newsItem h3{
+
+margin:0;
+font-size:16px;
+
+}
+
+.newsItem p{
+
+color:gray;
+font-size:13px;
+
+}
+
+.trendSection{
+
+margin-top:30px;
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+} */
+
+/* PAGE */
+
+.newsPage{
+padding:40px;
+background:#f5f7fb;
+font-family: "Inter", Arial, sans-serif;
+min-height:100vh;
+}
+
+
+/* TITLE */
+
+.title{
+font-size:32px;
+font-weight:700;
+margin-bottom:25px;
+color:#1f2937;
+}
+
+
+
+/* STOCK BUTTONS */
+
+.stockButtons{
+display:flex;
+gap:12px;
+margin-bottom:25px;
+flex-wrap:wrap;
+}
+
+.stockBtn{
+padding:10px 20px;
+border:none;
+background:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+font-size:14px;
+box-shadow:0 2px 6px rgba(0,0,0,0.08);
+transition:all .25s ease;
+}
+
+.stockBtn:hover{
+background:#2563eb;
+color:white;
+transform:translateY(-2px);
+}
+
+
+
+/* STOCK CARD */
+
+.stockCard{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+
+/* STOCK HEADER */
+
+.stockHeader{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+
+.stockHeader h2{
+font-size:22px;
+color:#111827;
+}
+
+.price{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.priceValue{
+font-size:26px;
+font-weight:700;
+}
+
+.green{
+color:#16a34a;
+font-weight:600;
+}
+
+.red{
+color:#dc2626;
+font-weight:600;
+}
+
+
+
+/* CHART */
+
+.chartBox{
+margin-top:25px;
+background:#fafafa;
+padding:15px;
+border-radius:10px;
+}
+
+
+
+/* STATS GRID */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+margin-top:25px;
+}
+
+.stats div{
+background:#f8fafc;
+padding:14px;
+border-radius:8px;
+font-size:14px;
+color:#374151;
+box-shadow:0 1px 3px rgba(0,0,0,0.05);
+}
+
+.stats b{
+display:block;
+font-size:16px;
+margin-top:4px;
+color:#111827;
+}
+
+
+
+/* COMPANY DESCRIPTION */
+
+.companyDesc{
+margin-top:25px;
+font-size:15px;
+color:#4b5563;
+line-height:1.6;
+}
+
+
+
+/* NEWS SECTION */
+
+.newsSection{
+margin-top:45px;
+}
+
+.newsSection h2{
+margin-bottom:18px;
+color:#1f2937;
+}
+
+
+
+/* NEWS CARDS */
+
+.newsItem{
+display:block;
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+text-decoration:none;
+transition:all .25s ease;
+}
+
+.newsItem:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.newsItem h3{
+margin:0;
+font-size:17px;
+color:#111827;
+}
+
+.newsDesc{
+margin-top:6px;
+font-size:14px;
+color:#4b5563;
+line-height:1.5;
+}
+
+.newsMeta{
+display:block;
+margin-top:8px;
+font-size:13px;
+color:#6b7280;
+}
+
+
+
+/* MARKET TREND */
+/* MARKET TRENDS GRID */
+
+.marketTrends{
+margin-top:40px;
+}
+
+.marketTrends h2{
+margin-bottom:20px;
+color:#1f2937;
+letter-spacing:2px;
+}
+
+.trendGrid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.trendCard{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 12px rgba(0,0,0,0.08);
+transition:all .25s ease;
+}
+
+.trendCard:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.trendCard h3{
+margin-bottom:8px;
+color:#111827;
+}
+
+.trendCard p{
+font-size:14px;
+color:#4b5563;
+line-height:1.6;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.trendGrid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:500px){
+
+.trendGrid{
+grid-template-columns:1fr;
+}
+
+}
