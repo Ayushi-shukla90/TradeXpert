@@ -5,8 +5,8 @@ import { Routes, Route } from 'react-router-dom';
 import Login from './Login'
  import './index.css'
  import SignUp from './Signup';
-import Dashboard from './DashBoard';
-import News from './News';
+import Dashboard from './pages/DashBoard';
+import News from './pages/News';
 
 function App() {
 

@@ -12,10 +12,6 @@ const userSchema = new mongoose.Schema({
   passWord: {
     type: String,
     required: true
-  },
-  followers: {
-    type: Array,
-    default: []
   }
 }, { timestamps: true });
 
